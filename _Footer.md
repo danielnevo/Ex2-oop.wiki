@@ -1,0 +1,3 @@
+Pokémon game!
+In the game we have Pokemon and agents
+The goal of the game is to eat as many Pokemon as possible and get as high a score as possible![https://www.google.co.il/url?sa=i&url=https%3A%2F%2Fil.ign.com%2Fpokemon%2F44889%2Fnews%2Fsdrt-hmngh-hmqvryt-shl-pvqymvn-mgyh-lsyvmh-lakhr-23-shnym&psig=AOvVaw264hZ0WwHmykvRTE4OJtIC&ust=1609270940236000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMjn3Me38e0CFQAAAAAdAAAAABAE](https://www.google.co.il/url?sa=i&url=https%3A%2F%2Fil.ign.com%2Fpokemon%2F44889%2Fnews%2Fsdrt-hmngh-hmqvryt-shl-pvqymvn-mgyh-lsyvmh-lakhr-23-shnym&psig=AOvVaw0RH4MBcYklkntOwcXxCPE5&ust=1609269606898000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPCqgsuy8e0CFQAAAAAdAAAAABAE)
